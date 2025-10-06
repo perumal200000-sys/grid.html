@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+
+        h1{
+            text-align: center;
+        }
+        .grid{
+            display: grid;
+            grid-template-columns: 1fr 2fr 1fr;
+            grid-template-rows: 80px ;
+            background-color: bisque;
+            text-align: center;
+            align-items: center;
+            gap: 10px;
+            padding: 10px;
+
+        }
+
+        .grid-item{
+            background-color: lightgoldenrodyellow;
+            padding: 10px;
+            border: 2px solid black;
+            border-radius: 10px;
+        }
+
+        .grid1{
+            display: grid;
+            grid-template-columns: 100px 100px 100px;
+            gap: 10px;
+            padding: 10px;
+            text-align: center;
+            background-color: lightgrey;
+            width: 320px;
+            margin-left: 500px;
+            border-radius: 10px;
+
+        }
+
+        .grid1i{
+            padding: 10px;
+            background-color: lightskyblue;
+            border: 2px solid ;
+            border-radius: 10px;
+        
+        }
+
+        .span{
+            display: grid;
+            grid-template-columns: 1fr 1fr 1fr;
+            grid-template-rows: auto;
+            background-color: lightcoral;
+            text-align: center;
+            padding: 10px;
+            gap: 10px;
+            border-radius: 10px;
+            width: 500px;
+            margin-left: 400px;
+        }
+
+        .span > div{
+            padding: 10px;
+            background-color: black;
+            color: white;
+            border-radius: 20px;
+            
+        }
+
+        .span1{
+            grid-column-start: 1;
+            grid-column-end: 3;
+        }
+
+        .span2{
+            grid-row-start: 2;
+            grid-row-end: 4;
+            align-content: center;
+            
+        }
+
+        .webpage{
+            display: grid;
+            grid-template-areas: "header header header" " nav article ads" "fooeter footer footer";
+            grid-template-columns: 60px 1fr 40px;
+            grid-template-rows: 20% 1fr 15%;
+            grid-gap: 2px;
+        }
+
+        #header{
+            grid-area: header;
+        }
+        
+
+    </style>
+</head>
+<body>
+    <h1>Grid</h1>
+
+    <div class="grid">
+        <div class="grid-item">Box 1</div>
+        <div class="grid-item">Box 2</div>
+        <div class="grid-item">Box 3</div>
+        <div class="grid-item">Box 4</div>
+        <div class="grid-item">Box 5</div>
+    </div>
+
+    
+    <h1> Grid Mobile Number</h1>
+
+    <div class="grid1">
+        <div class="grid1i">1</div>
+        <div class="grid1i">2</div>
+        <div class="grid1i">3</div>
+        <div class="grid1i">4</div>
+        <div class="grid1i">5</div>
+        <div class="grid1i">6</div>
+        <div class="grid1i">7</div>
+        <div class="grid1i">8</div>
+        <div class="grid1i">9</div>
+        <div class="grid1i">#</div>
+        <div class="grid1i">0</div>
+        <div class="grid1i">%</div>
+    </div>
+
+
+    <h1>span Grid view</h1>
+    <div class="span">
+    <div class="span1">Gilli</div>
+    <div class="span2">Kaithi</div>
+    <div class="span3">Leo</div>
+    <div>90<sup>s</sup></div>
+    <div>Ilayaraja</div>
+    <div>Aniruth</div>
+    <div>Harish Jeyaraj</div>
+    </div>
+
+    <div class="Webpage">
+    <h1> Web Page </h1>
+
+    <div id="header">Header</div>
+    <div id="Nav">nav</div>
+    <div id="Article">Article</div>
+    <div id="Ads">Ads</div>
+    <div id="Fooetr">Foooter</div>
+    </div>
+</body>
+</html>
